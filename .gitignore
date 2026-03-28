@@ -1,0 +1,14 @@
+node_modules/
+.cache/
+*.log
+.DS_Store
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.bmp
+*.ico
+*.pdf
+*.zip
+*.tar.gz
